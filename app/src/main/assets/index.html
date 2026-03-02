@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My College App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">🎓 SHIKSHA ENGINEERING COLLEGE</div>
+    <ul>
+        <li onclick="showSection('home')">Home</li>
+        <li onclick="showSection('about')">About</li>
+        <li onclick="showSection('contact')">Contact</li>
+        <li onclick="showSection('placements')">Placements</li>
+        <li onclick="showSection('gallery')">Gallery</li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <!-- HOME -->
+    <section id="home" class="card active">
+
+        <div class="home-card">
+            <img src="collegehome.png">
+            <h2>SHIKSHA ENGINEERING COLLEGE</h2>
+            <p>Established in 2005, XYZ Engineering College is one of the leading institutions committed to academic excellence and innovation.</p>
+            <p>The campus spreads across 25 acres with modern infrastructure, digital classrooms, advanced laboratories, and green surroundings.</p>
+            <ul class="college-list">
+                <li>Affiliated to Recognized University</li>
+                <li>Approved by AICTE</li>
+                <li>Experienced & Qualified Faculty</li>
+                <li>95% Placement Record</li>
+                <li>Wi-Fi Enabled Smart Campus</li>
+            </ul>
+            <p>Our mission is to empower students with knowledge and skills.</p>
+        </div>
+
+        <div class="home-card">
+            <img src="library.jpg">
+            <h2>Central Library</h2>
+            <p>Our Central Library houses 25,000+ books including journals and digital resources.</p>
+            <p>Digital learning facilities, high-speed internet and research databases available.</p>
+            <p>Working Hours: 8:30 AM – 6:00 PM</p>
+        </div>
+
+        <div class="home-card">
+            <img src="playground.jpg">
+            <h2>Playground</h2>
+            <p>Spacious playground for outdoor and indoor sports.</p>
+            <ul class="sports-list">
+                <li>Cricket Ground</li>
+                <li>Football & Volleyball Courts</li>
+                <li>Basketball Court</li>
+                <li>Indoor Games</li>
+            </ul>
+        </div>
+
+        <div class="home-card">
+            <img src="auditorium.jpg">
+            <h2>Auditorium</h2>
+            <p>Fully air-conditioned auditorium with 1000+ seating capacity.</p>
+            <ul class="auditorium-list">
+                <li>Advanced Sound System</li>
+                <li>LED Display</li>
+                <li>Seminars & Cultural Events</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="card">
+        <div class="profile-card">
+            <img src="profile.jpg" class="profile-img">
+            <h2>Vennela Aravapalli</h2>
+            <p class="role">B.Tech – Artificial Intelligence and Data Science Engineering</p>
+            <p>I am a passionate and dedicated Artificial Intelligence and Data Science student interested in Android Development, Web Development, and Software Engineering.</p>
+            <ul class="about-list">
+                <li>📚 Year: 2nd Year</li>
+                <li>💻 Skills: HTML, CSS, JavaScript, Java, Kotlin</li>
+                <li>📱 Android App Development</li>
+                <li>🚀 Interested in Full Stack Development</li>
+                <li>🎯 Goal: To become a Software Engineer</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card">
+
+        <h2>Contact Us</h2>
+
+        <div class="contact-container">
+
+            <div class="contact-box">
+                <p><b>College Name:</b> SHIKSHA ENGINEERING COLLEGE</p>
+
+                <p><b>Address:</b><br>
+                    The Campus is located at about 2 km from Ongole town,
+                    on Ongole-Pondur road adjoining the National Highway-5.<br>
+                    Ponduru Road,<br>
+                    Vengamukkapalem,<br>
+                    Ongole,<br>
+                    Prakasam Dist,<br>
+                    Andhra Pradesh - 523272</p>
+
+                <p><b>Phone:</b> +91 9876543210</p>
+                <p><b>Email:</b> QIS@gmail.com</p>
+                <p><b>Office Hours:</b> 9:00 AM – 4:30 PM (Mon–Sat)</p>
+            </div>
+
+            <div class="contact-form">
+                <h3>Send Enquiry</h3>
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea placeholder="Your Message"></textarea>
+                <button>Submit</button>
+            </div>
+
+        </div>
+
+    </section>
+    <section id="placements" class="card">
+
+        <h2>Training & Placement Cell</h2>
+
+        <!-- Placement Banner Image -->
+        <img src="Screenshot%202026-02-26%20220824.png" class="placement-img">
+
+        <div class="package-details">
+
+            <h3>Placement Highlights 2024</h3>
+
+            <div class="stats-container">
+                <div class="stat-box">
+                    <p><b>Highest Package</b></p>
+                    <h4>12 LPA</h4>
+                </div>
+
+                <div class="stat-box">
+                    <p><b>Average Package</b></p>
+                    <h4>4.5 LPA</h4>
+                </div>
+
+                <div class="stat-box">
+                    <p><b>Placement %</b></p>
+                    <h4>95%</h4>
+                </div>
+
+                <div class="stat-box">
+                    <p><b>Companies Visited</b></p>
+                    <h4>50+</h4>
+                </div>
+
+                <div class="stat-box">
+                    <p><b>Students Placed</b></p>
+                    <h4>320+</h4>
+                </div>
+            </div>
+
+            <h3 style="margin-top:20px;">Top Recruiters</h3>
+
+            <p>
+                Aegis, Aurus, BYD, CGI, DAZN, Euler Motors, MEIL,
+                RecVue, STS, Sopra Steria, Tzest Technology Services,
+                Vijai Electricals.
+            </p>
+
+            <p style="margin-top:10px;">
+                Our Placement Cell conducts regular training programs
+                including aptitude training, coding practice sessions,
+                mock interviews, resume building workshops, and soft skills development.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="card">
+        <h2>College Events Gallery</h2>
+        <div class="event-gallery">
+            <img src="g1.jpg">
+            <img src="g2.jpg">
+            <img src="g3.jpg">
+            <img src="g4.jpg">
+            <img src="g5.jpg">
+            <img src="g6.jpg">
+            <img src="g7.jpg">
+            <img src="g8.jpg">
+        </div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
